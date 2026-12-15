@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a28">
+<title>Dynasty Eat &amp; Greet | A Place to Gather in Daska</title>
+<meta name="description" content="Discover Dynasty Eat & Greet in Daska. Explore the dining experience, sample menu inspiration, location and contact details.">
+<meta property="og:title" content="Dynasty Eat & Greet — Daska">
+<meta property="og:description" content="Good food. Unhurried moments. A place to gather.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#122523;--ink2:#1b3431;--cream:#f5f1e9;--paper:#fffdf8;--jade:#0e746b;--jade2:#145c55;--copper:#c18a60;--muted:#737d77;--line:rgba(18,37,35,.13);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--shadow:0 22px 70px rgba(15,35,32,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;width:100%;height:100%;object-fit:cover}::selection{background:#c9e0d9;color:var(--ink)}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.eyebrow{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.2em;font-size:10px;font-weight:700;color:var(--jade)}.eyebrow:before{content:"";width:27px;height:1px;background:var(--copper)}.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.045em}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 22px;border:1px solid transparent;background:var(--jade);color:white;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;transition:.25s ease;cursor:pointer}.btn:hover{background:var(--ink);transform:translateY(-2px)}.btn-outline{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}.btn-outline:hover{background:#fff;color:var(--ink)}.arrow{font-size:17px;line-height:1}
+header{position:absolute;z-index:20;inset:0 0 auto;color:white}.nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18)}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:42px;height:42px;border:1px solid rgba(255,255,255,.7);display:grid;place-items:center;font-family:var(--serif);font-size:24px;line-height:1;color:#e8c9a8}.brand-name{font-size:12px;line-height:1.1;letter-spacing:.16em;font-weight:700;text-transform:uppercase}.brand-name small{display:block;font-size:8px;letter-spacing:.28em;font-weight:500;margin-top:5px;color:#d9c9b9}.nav-links{display:flex;align-items:center;gap:32px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}.nav-links a{opacity:.84;transition:.2s}.nav-links a:hover{opacity:1;color:#e9c5a1}.nav-cta{border:1px solid rgba(255,255,255,.6);padding:13px 17px}.menu-toggle{display:none;background:transparent;color:white;border:1px solid rgba(255,255,255,.45);width:44px;height:44px;font-size:22px}
+.hero{position:relative;min-height:760px;height:min(850px,100svh);background:#142c29;color:#fff;overflow:hidden;display:flex;align-items:center}.hero-photo{position:absolute;inset:0}.hero-photo img{object-position:center 55%;opacity:.64;transform:scale(1.025);animation:heroZoom 12s ease-out both}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,26,24,.92) 0%,rgba(9,26,24,.73) 43%,rgba(9,26,24,.18) 100%),linear-gradient(0deg,rgba(9,26,24,.55),transparent 45%)}.hero-content{position:relative;z-index:2;padding-top:100px;max-width:760px}.hero .eyebrow{color:#e5c19d}.hero h1{font:500 clamp(58px,8.3vw,112px)/.98 var(--serif);letter-spacing:-.06em;margin:27px 0 22px;max-width:800px}.hero h1 em{font-weight:500;color:#e8c5a1}.hero-copy{font-size:15px;line-height:1.8;color:rgba(255,255,255,.78);max-width:430px;margin:0 0 32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-meta{position:absolute;z-index:2;bottom:35px;left:0;right:0;display:flex;justify-content:space-between;align-items:end;color:rgba(255,255,255,.82);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.rating{display:flex;align-items:center;gap:9px}.stars{color:#e8bd68;letter-spacing:2px;font-size:14px}.hero-index{display:flex;align-items:center;gap:13px}.hero-index:before{content:"";width:50px;height:1px;background:var(--copper)}
+.trustbar{background:var(--cream);border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:25px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:13px;border-right:1px solid var(--line);min-height:44px}.trust-item:last-child{border:0}.trust-icon{color:var(--jade);font-size:20px}.trust-item strong{display:block;font-size:12px;letter-spacing:.04em}.trust-item span{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.intro{padding:130px 0 125px}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}.intro h2{font:500 clamp(42px,5vw,66px)/1.08 var(--serif);margin:22px 0 24px;letter-spacing:-.05em}.intro h2 span{color:var(--jade)}.intro p{font-size:14px;line-height:1.95;color:#65716b;max-width:490px}.text-link{display:inline-flex;align-items:center;gap:14px;margin-top:22px;color:var(--jade);font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}.text-link span{font-size:18px;transition:.2s}.text-link:hover span{transform:translateX(5px)}.intro-visual{position:relative;padding:0 36px 34px 0}.intro-visual .main-img{height:490px;overflow:hidden}.intro-visual .small-img{position:absolute;width:43%;height:220px;right:0;bottom:0;border:9px solid var(--paper);box-shadow:var(--shadow)}.image-note{position:absolute;left:-22px;bottom:62px;writing-mode:vertical-rl;transform:rotate(180deg);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section-head h2{font:500 clamp(40px,5vw,62px)/1.05 var(--serif);letter-spacing:-.05em;margin:15px 0 0}.section-head p{max-width:320px;font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.menu-section{background:var(--ink);color:#fff;padding:115px 0 125px;position:relative;overflow:hidden}.menu-section:before{content:"D";position:absolute;font:600 420px/1 var(--serif);right:-25px;top:-125px;color:rgba(255,255,255,.025)}.menu-section .eyebrow{color:#d9b28e}.menu-section .section-head p{color:rgba(255,255,255,.55)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 35px}.filter{background:transparent;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);padding:12px 17px;font-size:10px;text-transform:uppercase;letter-spacing:.1em;cursor:pointer;transition:.2s}.filter.active,.filter:hover{background:var(--copper);border-color:var(--copper);color:#172724}.dish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.dish{border:1px solid rgba(255,255,255,.13);background:#18312e;transition:.35s;min-width:0}.dish[hidden]{display:none}.dish:hover{transform:translateY(-6px);border-color:rgba(225,184,144,.65)}.dish-image{height:225px;position:relative;overflow:hidden;background:#293b36}.dish-image img{transition:transform .7s}.dish:hover .dish-image img{transform:scale(1.06)}.dish-tag{position:absolute;left:15px;bottom:15px;background:var(--copper);color:#152a27;padding:7px 10px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}.dish-body{padding:20px 20px 22px}.dish-body h3{font:500 23px var(--serif);margin:0 0 8px}.dish-body p{font-size:11px;line-height:1.7;color:rgba(255,255,255,.56);margin:0}.sample-note{font-size:10px;color:rgba(255,255,255,.46);margin-top:24px;letter-spacing:.03em}
+.experience{padding:125px 0;background:var(--cream)}.experience-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:85px;align-items:center}.experience-photo{height:590px;position:relative}.experience-photo img{object-position:center}.experience-photo:after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--copper);pointer-events:none}.experience-copy h2{font:500 clamp(42px,5vw,64px)/1.05 var(--serif);letter-spacing:-.05em;margin:18px 0 25px}.experience-copy>p{font-size:14px;line-height:1.9;color:#68736d}.values{margin-top:36px;border-top:1px solid var(--line)}.value{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:19px 0;border-bottom:1px solid var(--line)}.value-no{font:500 20px var(--serif);color:var(--copper)}.value h3{font-size:13px;margin:0 0 6px}.value p{font-size:11px;line-height:1.65;color:var(--muted);margin:0}
+.gallery{padding:120px 0}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr 1fr;grid-template-rows:245px 245px;gap:14px}.gallery-item{position:relative;overflow:hidden;background:#e9e1d5;cursor:zoom-in}.gallery-item:first-child{grid-row:span 2}.gallery-item:nth-child(4){grid-column:2/4}.gallery-item img{transition:transform .7s}.gallery-item:hover img{transform:scale(1.06)}.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.45));opacity:.6}.gallery-label{position:absolute;z-index:1;bottom:17px;left:19px;color:white;font-size:10px;text-transform:uppercase;letter-spacing:.14em}
+.visit{background:#e9e4da;padding:105px 0}.visit-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}.visit-copy h2{font:500 clamp(43px,5vw,65px)/1.04 var(--serif);letter-spacing:-.05em;margin:18px 0}.visit-copy>p{font-size:13px;line-height:1.85;color:#66716b}.contact-list{margin-top:28px}.contact-row{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid rgba(18,37,35,.13);align-items:flex-start}.contact-symbol{width:32px;height:32px;border:1px solid rgba(14,116,107,.35);display:grid;place-items:center;color:var(--jade);flex:none}.contact-row small{display:block;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}.contact-row strong,.contact-row a{font-size:13px;font-weight:600;line-height:1.6}.visit-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.map-panel{height:500px;background:#d5ded7;position:relative;overflow:hidden;box-shadow:var(--shadow)}.map-panel iframe{width:100%;height:100%;border:0;filter:grayscale(.35) saturate(.75)}.map-label{position:absolute;left:20px;bottom:20px;background:var(--paper);padding:14px 18px;box-shadow:0 8px 30px rgba(0,0,0,.12);font-size:11px}.map-label strong{display:block;margin-bottom:4px}.map-label span{color:var(--muted)}
+.closing{background:var(--jade2);color:#fff;padding:85px 0;text-align:center;position:relative;overflow:hidden}.closing:before,.closing:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.1);border-radius:50%;top:50%;transform:translateY(-50%)}.closing:before{left:-150px}.closing:after{right:-150px}.closing .eyebrow{justify-content:center;color:#e8c5a1}.closing h2{font:500 clamp(42px,6vw,70px)/1.04 var(--serif);letter-spacing:-.05em;margin:18px 0}.closing p{color:rgba(255,255,255,.72);font-size:13px;margin:0 auto 26px;max-width:430px;line-height:1.8}
+footer{background:#0c201e;color:white;padding:65px 0 25px}.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:48px}.footer-brand p{max-width:300px;font-size:11px;line-height:1.8;color:rgba(255,255,255,.5);margin-top:20px}.footer-col h4{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#d7b18d;margin:0 0 20px}.footer-col a,.footer-col p{display:block;font-size:11px;color:rgba(255,255,255,.65);margin:0 0 12px;line-height:1.7}.footer-col a:hover{color:#fff}.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:20px;display:flex;justify-content:space-between;gap:20px;color:rgba(255,255,255,.4);font-size:9px;letter-spacing:.06em}.concept{position:fixed;z-index:40;right:16px;bottom:15px;background:rgba(15,39,36,.88);color:#fff;padding:9px 12px;font-size:9px;letter-spacing:.1em;text-transform:uppercase;backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18)}
+.lightbox{position:fixed;z-index:60;inset:0;background:rgba(4,15,14,.94);display:none;align-items:center;justify-content:center;padding:30px}.lightbox.open{display:flex}.lightbox img{width:auto;height:auto;max-width:min(100%,1100px);max-height:85vh;object-fit:contain}.lightbox-close{position:absolute;top:20px;right:24px;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.5);width:44px;height:44px;font-size:24px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:none}
+@keyframes heroZoom{from{transform:scale(1.09)}to{transform:scale(1.025)}}
+@media(max-width:850px){.nav-links{gap:18px}.nav-links a:not(.nav-cta){display:none}.intro-grid,.experience-grid,.visit-grid{gap:45px}.dish-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-rows:200px 200px}.experience-photo{height:500px}.map-panel{height:430px}}
+@media(max-width:600px){.wrap{width:min(100% - 36px,500px)}.nav{height:72px}.brand-mark{width:37px;height:37px}.brand-name{font-size:10px}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#102a28;padding:22px 24px 25px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid rgba(255,255,255,.16)}.nav-links.open{display:flex}.nav-links a,.nav-links a:not(.nav-cta){display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}.nav-links .nav-cta{text-align:center;margin-top:12px;padding:14px}.menu-toggle{display:block}.hero{height:790px;min-height:690px;max-height:900px;align-items:flex-end;padding-bottom:112px}.hero-photo img{object-position:58% center}.hero:after{background:linear-gradient(0deg,rgba(8,24,22,.96) 0%,rgba(8,24,22,.65) 52%,rgba(8,24,22,.15) 100%)}.hero-content{padding-top:100px}.hero h1{font-size:clamp(54px,15vw,76px);margin:20px 0 17px}.hero-copy{font-size:13px;max-width:330px}.hero-actions{gap:9px}.btn{min-height:49px;padding:0 15px;font-size:10px}.hero-meta{bottom:25px;align-items:center}.hero-index{display:none}.trust-grid{padding:17px 0;grid-template-columns:repeat(3,1fr)}.trust-item{gap:7px;padding:0 5px;justify-content:flex-start}.trust-icon{font-size:16px}.trust-item strong{font-size:10px}.trust-item span{font-size:8px}.intro{padding:85px 0}.intro-grid{grid-template-columns:1fr;gap:40px}.intro h2{font-size:48px}.intro p{font-size:13px}.intro-visual{padding:0 24px 24px 0}.intro-visual .main-img{height:370px}.intro-visual .small-img{height:155px;width:45%;border-width:6px}.image-note{left:-16px;bottom:40px;font-size:8px}.menu-section,.experience,.gallery{padding:82px 0}.section-head{display:block;margin-bottom:30px}.section-head h2{font-size:46px}.section-head p{margin-top:15px}.filters{gap:7px;margin-bottom:24px}.filter{padding:10px 11px;font-size:9px}.dish-grid{grid-template-columns:1fr 1fr;gap:11px}.dish-image{height:145px}.dish-body{padding:14px 12px 16px}.dish-body h3{font-size:18px}.dish-body p{font-size:10px}.dish-tag{font-size:8px;left:9px;bottom:9px;padding:6px 7px}.sample-note{font-size:9px;line-height:1.6}.experience-grid{grid-template-columns:1fr;gap:40px}.experience-photo{height:390px;margin-right:12px}.experience-copy h2{font-size:47px}.experience-copy>p{font-size:13px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:240px 160px 160px;gap:9px}.gallery-item:first-child{grid-row:span 2}.gallery-item:nth-child(4){grid-column:1/3}.gallery-label{font-size:8px;left:11px;bottom:11px}.visit{padding:82px 0}.visit-grid{grid-template-columns:1fr;gap:35px}.visit-copy h2{font-size:49px}.map-panel{height:350px}.closing{padding:70px 0}.closing:before{left:-220px}.closing:after{right:-220px}.closing h2{font-size:48px}.footer-top{grid-template-columns:1fr 1fr;gap:30px 22px}.footer-brand{grid-column:1/3}.footer-bottom{flex-direction:column;gap:9px}.concept{right:9px;bottom:9px;font-size:8px;padding:7px 9px}}
+@media(max-width:360px){.wrap{width:calc(100% - 28px)}.hero h1{font-size:51px}.dish-grid{grid-template-columns:1fr}.dish-image{height:185px}.trust-item strong{font-size:9px}.gallery-grid{grid-template-rows:210px 145px 145px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Dynasty Eat and Greet home">
+      <span class="brand-mark">D</span><span class="brand-name">Dynasty Eat &amp; Greet<small>DASKA · PAKISTAN</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#experience">The Experience</a><a href="#menu">Menu Preview</a><a href="#gallery">Gallery</a><a href="#visit">Find Us</a>
+      <a class="nav-cta" href="tel:+923444900136">Call to Connect ↗</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-photo"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=88" alt="Warmly lit contemporary restaurant dining room" fetchpriority="high"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow">A dining destination in Daska</div>
+    <h1>Make room<br>for <em>good</em><br>moments.</h1>
+    <p class="hero-copy">A welcoming table, food worth sharing, and time well spent. Step into the Dynasty Eat &amp; Greet experience.</p>
+    <div class="hero-actions"><a class="btn" href="#menu">Explore the menu <span class="arrow">↗</span></a><a class="btn btn-outline" href="#visit">Find Dynasty <span class="arrow">↗</span></a></div>
+  </div>
+  <div class="wrap hero-meta"><div class="rating"><span class="stars">★★★★★</span><span>4.3 Google rating · 86 reviews</span></div><div class="hero-index">COLLEGE ROAD AREA · DASKA</div></div>
+</section>
+<div class="trustbar"><div class="wrap trust-grid">
+  <div class="trust-item"><span class="trust-icon">✳</span><div><strong>For every gathering</strong><span>A table to come together</span></div></div>
+  <div class="trust-item"><span class="trust-icon">⌖</span><div><strong>In the heart of Daska</strong><span>Circular Road · Civil Chowk</span></div></div>
+  <div class="trust-item"><span class="trust-icon">◷</span><div><strong>Open late</strong><span>Listed closing time: 1:00 AM</span></div></div>
+</div></div>
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div class="reveal"><div class="eyebrow">More than a meal</div><h2 class="serif">A place to pause.<br><span>A reason to gather.</span></h2>
+      <p>Some moments deserve more than a quick meal. Catch up with friends, bring the family together, or simply take a break from the day. Dynasty Eat &amp; Greet is a place to make time for the table.</p>
+      <p>Come as you are. Let the evening unfold.</p>
+      <a class="text-link" href="#visit">Plan your visit <span>→</span></a>
+    </div>
+    <div class="intro-visual reveal">
+      <div class="main-img"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85" alt="Restaurant table prepared for a shared dining experience" loading="lazy"></div>
+      <div class="small-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=85" alt="Freshly grilled food served to share" loading="lazy"></div>
+      <span class="image-note">Good food · Good company</span>
+    </div>
+  </div>
+</section>
+<section class="menu-section" id="menu">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="eyebrow">A taste of the table</div><h2 class="serif">Explore the possibilities.</h2></div><p>A visual menu preview inspired by much-loved dining favourites. Ask the restaurant for its current menu and availability.</p></div>
+    <div class="filters reveal" role="group" aria-label="Filter sample menu categories">
+      <button class="filter active" data-filter="all" aria-pressed="true">All inspiration</button>
+      <button class="filter" data-filter="grill" aria-pressed="false">Grills</button>
+      <button class="filter" data-filter="rice" aria-pressed="false">Rice</button>
+      <button class="filter" data-filter="comfort" aria-pressed="false">Comfort food</button>
+      <button class="filter" data-filter="sweet" aria-pressed="false">Something sweet</button>
+    </div>
+    <div class="dish-grid">
+      <article class="dish reveal" data-category="grill"><div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=850&q=85" alt="Grilled meat platter inspiration" loading="lazy"><span class="dish-tag">From the grill</span></div><div class="dish-body"><h3>Smoky grill platter</h3><p>A sample idea for a table made for sharing.</p></div></article>
+      <article class="dish reveal" data-category="rice"><div class="dish-image"><img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=850&q=85" alt="Fragrant rice dish inspiration" loading="lazy"><span class="dish-tag">Rice favourites</span></div><div class="dish-body"><h3>Fragrant rice bowl</h3><p>A sample presentation of a classic comfort favourite.</p></div></article>
+      <article class="dish reveal" data-category="comfort"><div class="dish-image"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=850&q=85" alt="Chicken meal inspiration" loading="lazy"><span class="dish-tag">Comfort food</span></div><div class="dish-body"><h3>House-style chicken</h3><p>A sample dish concept, not a confirmed menu listing.</p></div></article>
+      <article class="dish reveal" data-category="grill"><div class="dish-image"><img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=850&q=85" alt="Grilled steak and sides inspiration" loading="lazy"><span class="dish-tag">Made to share</span></div><div class="dish-body"><h3>Signature grill selection</h3><p>An illustrative take on a generous shared platter.</p></div></article>
+      <article class="dish reveal" data-category="comfort"><div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=850&q=85" alt="Fresh meal bowl inspiration" loading="lazy"><span class="dish-tag">Fresh choices</span></div><div class="dish-body"><h3>Fresh &amp; flavourful</h3><p>A sample idea for a lighter meal at the table.</p></div></article>
+      <article class="dish reveal" data-category="sweet"><div class="dish-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=850&q=85" alt="Dessert with berries and cream" loading="lazy"><span class="dish-tag">A sweet finish</span></div><div class="dish-body"><h3>Dessert moment</h3><p>A little something sweet to finish the occasion.</p></div></article>
+    </div>
+    <p class="sample-note">MENU CONCEPT ONLY · Dish names and images are illustrative. No items or prices are represented as verified Dynasty offerings.</p>
+  </div>
+</section>
+<section class="experience" id="experience">
+  <div class="wrap experience-grid">
+    <div class="experience-photo reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85" alt="Inviting restaurant interior with warm lighting" loading="lazy"></div>
+    <div class="experience-copy reveal"><div class="eyebrow">The Dynasty feeling</div><h2 class="serif">The best moments happen around a table.</h2><p>Dining is about more than what is on the plate. It is the conversations that run long, the shared dishes in the middle, and the people who make an ordinary day feel special.</p>
+      <div class="values">
+        <div class="value"><span class="value-no">01</span><div><h3>Bring your people</h3><p>Make space for family time, friendly catch-ups and celebrations big or small.</p></div></div>
+        <div class="value"><span class="value-no">02</span><div><h3>Take your time</h3><p>Slow down, settle in and enjoy the moment at your own pace.</p></div></div>
+        <div class="value"><span class="value-no">03</span><div><h3>Make it memorable</h3><p>Because the best part of going out is often who you share it with.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal"><div><div class="eyebrow">A closer look</div><h2 class="serif">Set the scene.</h2></div><p>A moodboard of dining, flavour and atmosphere. Imagery shown is illustrative, not a verified photo record of the venue.</p></div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" tabindex="0" role="button" aria-label="View restaurant dining image"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior and dining tables" loading="lazy"><span class="gallery-label">The atmosphere</span></div>
+      <div class="gallery-item reveal" tabindex="0" role="button" aria-label="View grilled food image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled food close-up" loading="lazy"><span class="gallery-label">On the table</span></div>
+      <div class="gallery-item reveal" tabindex="0" role="button" aria-label="View dessert image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Dessert served with fresh fruit" loading="lazy"><span class="gallery-label">Sweet moments</span></div>
+      <div class="gallery-item reveal" tabindex="0" role="button" aria-label="View restaurant dining image"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85" alt="Restaurant table setting and warm interior" loading="lazy"><span class="gallery-label">Gather around</span></div>
+    </div>
+  </div>
+</section>
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="visit-copy reveal"><div class="eyebrow">Come find us</div><h2 class="serif">Your table is in Daska.</h2><p>Find Dynasty Eat &amp; Greet around Civil Chowk on Circular Road. For the latest menu, availability and opening hours, contact the restaurant directly before setting out.</p>
+      <div class="contact-list">
+        <div class="contact-row"><span class="contact-symbol">⌖</span><div><small>Address</small><strong>Circular Rd, Civil Chowk,<br>Daska, 51010, Pakistan</strong></div></div>
+        <div class="contact-row"><span class="contact-symbol">☎</span><div><small>Call the restaurant</small><a href="tel:+923444900136">+92 344 4900136</a></div></div>
+        <div class="contact-row"><span class="contact-symbol">◷</span><div><small>Listed hours</small><strong>Open · Listed closing time 1:00 AM</strong><span style="display:block;color:#737d77;font-size:10px;margin-top:4px">Hours may change. Please confirm before visiting.</span></div></div>
+        <div class="contact-row"><span class="contact-symbol">★</span><div><small>Google rating</small><strong>4.3 / 5 · 86 reviews</strong></div></div>
+      </div>
+      <div class="visit-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Dynasty+Eat+%26+Greet+Circular+Road+Civil+Chowk+Daska+Pakistan" target="_blank" rel="noopener">Get directions ↗</a><a class="btn" style="background:transparent;color:var(--jade);border-color:var(--jade)" href="https://wa.me/923444900136" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+    </div>
+    <div class="map-panel reveal"><iframe title="Map showing Dynasty Eat and Greet area in Daska" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Circular%20Road%2C%20Civil%20Chowk%2C%20Daska%2C%20Pakistan&output=embed"></iframe><div class="map-label"><strong>Dynasty Eat &amp; Greet</strong><span>Circular Road · Civil Chowk · Daska</span></div></div>
+  </div>
+</section>
+<section class="closing"><div class="wrap reveal"><div class="eyebrow">Make an evening of it</div><h2 class="serif">Good food. Better company.</h2><p>Make your next catch-up a little more special. Get in touch with Dynasty Eat &amp; Greet.</p><a class="btn" style="background:#f2dfc9;color:#18312e" href="tel:+923444900136">Call Dynasty <span class="arrow">↗</span></a></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="footer-top">
+    <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">D</span><span class="brand-name">Dynasty Eat &amp; Greet<small>DASKA · PAKISTAN</small></span></a><p>A place to gather, share a meal and make room for good moments in Daska.</p></div>
+    <div class="footer-col"><h4>Explore</h4><a href="#experience">The experience</a><a href="#menu">Menu preview</a><a href="#gallery">Gallery</a><a href="#visit">Find us</a></div>
+    <div class="footer-col"><h4>Get in touch</h4><a href="tel:+923444900136">+92 344 4900136</a><a href="https://wa.me/923444900136" target="_blank" rel="noopener">WhatsApp</a><p>Circular Rd, Civil Chowk,<br>Daska, 51010, Pakistan</p></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> Dynasty Eat &amp; Greet. All rights reserved.</span><span>WEBSITE CONCEPT PREVIEW · NOT THE OFFICIAL WEBSITE</span></div>
+</div></footer>
+<div class="concept">Website concept preview</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer"><button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button><img id="lightboxImage" src="" alt=""></div>
+<script>
+(function(){
+ const nav=document.getElementById('navLinks'),toggle=document.getElementById('menuToggle');
+ toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');toggle.textContent=open?'×':'☰'});
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
+ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false')});btn.classList.add('active');btn.setAttribute('aria-pressed','true');const f=btn.dataset.filter;document.querySelectorAll('.dish').forEach(card=>{card.hidden=!(f==='all'||card.dataset.category===f)})}));
+ const lightbox=document.getElementById('lightbox'),lbImg=document.getElementById('lightboxImage');
+ function openImage(item){const img=item.querySelector('img');lbImg.src=img.currentSrc||img.src;lbImg.alt=img.alt;lightbox.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lightboxClose').focus()}
+ function closeImage(){lightbox.classList.remove('open');lbImg.src='';document.body.style.overflow=''}
+ document.querySelectorAll('.gallery-item').forEach(item=>{item.addEventListener('click',()=>openImage(item));item.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openImage(item)}})});
+ document.getElementById('lightboxClose').addEventListener('click',closeImage);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeImage()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeImage()});
+ const revealEls=document.querySelectorAll('.reveal');if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target)}}),{threshold:.12});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add('visible'));
+ document.querySelectorAll('img').forEach(img=>{img.addEventListener('error',()=>{img.style.display='none';const parent=img.parentElement;if(parent)parent.style.background='linear-gradient(135deg,#29443e,#b58a66)'},{once:true})});
+ document.getElementById('year').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
